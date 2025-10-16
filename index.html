@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celsius to Fahrenheit Converter</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Temperature Converter</h1>
+        <p>Convert between Celsius and Fahrenheit</p>
+        
+        <div class="converter">
+            <div class="input-group">
+                <label for="celsius">Celsius (°C)</label>
+                <input type="number" id="celsius" placeholder="Enter temperature in Celsius">
+            </div>
+            
+            <div class="swap-btn-container">
+                <button id="swap-btn" aria-label="Swap conversion direction">⇅</button>
+            </div>
+            
+            <div class="input-group">
+                <label for="fahrenheit">Fahrenheit (°F)</label>
+                <input type="number" id="fahrenheit" placeholder="Enter temperature in Fahrenheit">
+            </div>
+        </div>
+        
+        <div class="formula">
+            <p id="formula-text">°F = (°C × 9/5) + 32</p>
+        </div>
+        
+        <div class="common-temps">
+            <h3>Common Temperatures</h3>
+            <div class="temp-grid">
+                <div class="temp-item">
+                    <span>Water Freezes</span>
+                    <span>0°C = 32°F</span>
+                </div>
+                <div class="temp-item">
+                    <span>Room Temperature</span>
+                    <span>20°C = 68°F</span>
+                </div>
+                <div class="temp-item">
+                    <span>Body Temperature</span>
+                    <span>37°C = 98.6°F</span>
+                </div>
+                <div class="temp-item">
+                    <span>Water Boils</span>
+                    <span>100°C = 212°F</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
